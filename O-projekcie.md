@@ -1,1 +1,1 @@
-Naszym projektem jest blog w postaci aplikacja webowej. Będzie posiadał jednego admina, który jako jedyny będzie mógł dodawać posty. Serwis będzie dawał również możliwość rejestracji użytkowników, którzy będą mogli dodać wybrane posty do ulubionych oraz komentować posty. W projekcie wykorzystamy Spring MVC oraz jako bazę danych MongoDB. 
+Naszym projektem jest blog w postaci aplikacja webowej. 
